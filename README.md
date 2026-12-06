@@ -4,7 +4,7 @@
 
 - **Escuela:** Ciencias Básicas, Tecnología e Ingeniería (ECBTI).
 - **Curso:** Fundamentos de Programación.
-- **Código del curso:** 213022.
+- **Código del curso:** 1234.
 - **Actividad:** Fase 5 - Evaluación Final POA.
 - **Problema:** 3 - Control de Inventario y Reabastecimiento de Artículos.
 
